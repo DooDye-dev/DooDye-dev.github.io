@@ -10,7 +10,7 @@ body {
 }
 
 header {
-  background: #242424;
+  background: #7777D8;
   color: white;
   padding: 55px 20px;
   text-align: center;
@@ -33,7 +33,7 @@ main {
 }
 
 .article-card {
-  background: white;
+  background: #A9C7F5;
   padding: 24px;
   border-radius: 12px;
   cursor: pointer;
@@ -49,7 +49,7 @@ main {
 }
 
 .meta {
-  color: #777;
+  color: #7777D8;
   font-size: 13px;
 }
 
@@ -71,7 +71,7 @@ button {
 footer {
   text-align: center;
   padding: 30px;
-  color: #777;
+  color: #7777D8;
 }
 
 .filters {
@@ -82,12 +82,18 @@ footer {
 }
 
 .filters button {
-  background: #e8e8e8;
-  color: #242424;
+  background: #A9C7F5;
+  color: white;
   padding: 10px;
+  transition: transform 0.2s;
+}
+
+.filters button:hover {
+  transform: translateY(-3px);
 }
 
 .filters button.active {
   background: #242424;
   color: white;
+  transform: translateY(3px);
 }
