@@ -71,7 +71,7 @@ button {
 footer {
   text-align: center;
   padding: 30px;
-  color: #7777D8;
+  color: #242424;
 }
 
 .filters {
@@ -93,7 +93,7 @@ footer {
 }
 
 .filters button.active {
-  background: #242424;
+  background: #7777D8;
   color: white;
   transform: translateY(3px);
 }
