@@ -84,6 +84,7 @@ footer {
 .filters button {
   background: #e8e8e8;
   color: #242424;
+  padding: 10px;
 }
 
 .filters button.active {
