@@ -1,0 +1,26 @@
+{
+  "id": "mon-projet",
+  "title": "Mon projet",
+  "description": "Présentation de mon projet et de Pilo",
+  "author": "DooDye_",
+  "date": "2026-12-04",
+  "category": "Project",
+  "content": [
+    {
+      "type": "heading",
+      "text": "Présentation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le projet Pilo est un projet d'application de révisions gratuites. En effet, cette application est faite pour les collègiens français (pour l'instant) qui cherchent à s'améliorer dans leur résultats scolaires. Pilo est la mascotte mignonne de cette application qui sera révélée plus tard. Cette application sera en premièr temps disponible sur iPhone, puis sur Android. Elle utilisera l'intelligence artificielle locale pour fonctionner. J'ai crée le projet parce que je voulais aider au maximum les collègiens à atteindre leurs objectifs de notes et d'orientation. Cette app ne doit pas rapporter d'argent non réinvesti dans le projet."
+    },
+    {
+      "type": "heading",
+      "text": "À quoi ça sert ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Certains collègiens se découragent parce qu'ils n'arrivent pas à atteindre leurs objectifs de notes et d'organisation. L'app peut aider à restructurer et organiser les révisions avec un emploi du temps, des rappels, etc. Certains cours peuvent être difficiles à comprendre. L'app pourra créer des fiches de révision, des podcasts interactifs, des explications, etc. Des évaluations, des quiz et des objectifs seront mis en place dans l'app. Les cours seront organisés et au même endroit, pratique pour réviser !"
+    }
+  ]
+}
