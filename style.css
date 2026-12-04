@@ -73,3 +73,20 @@ footer {
   padding: 30px;
   color: #777;
 }
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.filters button {
+  background: #e8e8e8;
+  color: #242424;
+}
+
+.filters button.active {
+  background: #242424;
+  color: white;
+}
